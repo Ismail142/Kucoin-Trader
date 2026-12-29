@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "kucoin-trader",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "python index.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ismail142/Kucoin-Trader.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ismail142/Kucoin-Trader/issues"
+  },
+  "homepage": "https://github.com/Ismail142/Kucoin-Trader#readme",
+  "description": ""
+}
